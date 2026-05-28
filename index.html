@@ -1,0 +1,279 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>FashionHub</title>
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+
+<body>
+
+<header class="top-bar">
+  <div class="container top-bar-content">
+    <p>Free shipping on orders over $50</p>
+
+    <div class="auth-links">
+      <a href="#">Sign In</a>
+      <a href="#">Sign Up</a>
+    </div>
+  </div>
+</header>
+
+<nav class="navbar">
+  <div class="container nav-wrapper">
+
+    <div class="logo">
+      <h2>FashionHub</h2>
+    </div>
+
+    <input type="checkbox" id="menu-toggle">
+
+    <label for="menu-toggle" class="hamburger">
+      <span></span>
+      <span></span>
+      <span></span>
+    </label>
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#collections">Collections</a></li>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#blog">Blog</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+
+  </div>
+</nav>
+
+<section class="hero" id="home">
+
+  <div class="hero-overlay"></div>
+
+  <div class="container hero-content">
+    <p>SUMMER COLLECTION 2026</p>
+
+    <h1>Modern Fashion Collection</h1>
+
+    <span>
+      Premium quality fashion products with modern design.
+    </span>
+
+    <button>Shop Now</button>
+  </div>
+
+</section>
+
+<section class="collections" id="collections">
+
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Featured Collections</h2>
+    </div>
+
+    <div class="collection-grid">
+
+      <div class="collection-card">
+        <img src="https://i.postimg.cc/Xqmwr12c/clothing.webp">
+
+        <div class="overlay">
+          <h3>Clothing</h3>
+          <button>Explore</button>
+        </div>
+      </div>
+
+      <div class="collection-card">
+        <img src="https://i.postimg.cc/8CmBZH5N/shoes.webp">
+
+        <div class="overlay">
+          <h3>Shoes</h3>
+          <button>Explore</button>
+        </div>
+      </div>
+
+      <div class="collection-card">
+        <img src="https://i.postimg.cc/MHv7KJYp/access.webp">
+
+        <div class="overlay">
+          <h3>Accessories</h3>
+          <button>Explore</button>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="products" id="products">
+
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Top Products</h2>
+    </div>
+
+    <div class="product-grid">
+
+      <div class="product-card">
+        <img src="https://i.postimg.cc/8CmBZH5N/shoes.webp">
+
+        <div class="product-content">
+          <h3>England Shoes</h3>
+
+          <div class="rating">
+            ★★★★☆
+          </div>
+
+          <div class="price-row">
+            <span>$37</span>
+
+            <button>Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.postimg.cc/fbnB2yfj/na1.png">
+
+        <div class="product-content">
+          <h3>T-Shirt</h3>
+
+          <div class="rating">
+            ★★★★★
+          </div>
+
+          <div class="price-row">
+            <span>$15</span>
+
+            <button>Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <img src="https://i.postimg.cc/zD02zJq8/na2.png">
+
+        <div class="product-content">
+          <h3>Modern Bag</h3>
+
+          <div class="rating">
+            ★★★★☆
+          </div>
+
+          <div class="price-row">
+            <span>$25</span>
+
+            <button>Buy Now</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="blog" id="blog">
+
+  <div class="container">
+
+    <div class="section-title">
+      <h2>Latest News</h2>
+    </div>
+
+    <div class="blog-grid">
+
+      <div class="blog-card">
+        <img src="https://i.postimg.cc/2y6wbZCm/news1.jpg">
+
+        <div class="blog-content">
+          <p>12 Feb 2026</p>
+
+          <h3>Fashion Trends</h3>
+
+          <a href="#">Read More</a>
+        </div>
+      </div>
+
+      <div class="blog-card">
+        <img src="https://i.postimg.cc/9MXPK7RT/news2.jpg">
+
+        <div class="blog-content">
+          <p>18 Feb 2026</p>
+
+          <h3>Benefits Of Sunglasses</h3>
+
+          <a href="#">Read More</a>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+  <div class="container contact-wrapper">
+
+    <div class="contact-text">
+      <h2>Contact Us</h2>
+
+      <p>
+        We provide premium quality products with modern design.
+      </p>
+    </div>
+
+    <form class="contact-form">
+
+      <input type="text" placeholder="Name" required>
+
+      <input type="email" placeholder="Email" required>
+
+      <textarea placeholder="Message"></textarea>
+
+      <button type="submit">Send Message</button>
+
+    </form>
+
+  </div>
+
+</section>
+
+<footer>
+
+  <div class="container footer-wrapper">
+
+    <div>
+      <h3>FashionHub</h3>
+
+      <p>Modern ecommerce responsive website.</p>
+    </div>
+
+    <div>
+      <h4>Quick Links</h4>
+
+      <a href="#home">Home</a>
+      <a href="#products">Products</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+  </div>
+
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
